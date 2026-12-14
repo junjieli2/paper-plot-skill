@@ -1,6 +1,6 @@
 # User plotting rules
 
-This file stores additional durable preferences explicitly supplied in later prompts. Read it on every invocation of `paperplot`. Add only reusable rules, keep each rule concise, and merge duplicates.
+This file stores additional durable preferences explicitly supplied in later prompts. Read it on every invocation of `paper-plot-skill`. Add only reusable rules, keep each rule concise, and merge duplicates.
 
 ## Additional rules
 

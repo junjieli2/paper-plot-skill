@@ -1,4 +1,4 @@
-"""Small reusable helpers for paperPlot-compliant Matplotlib figures."""
+"""Small reusable helpers for paper-plot-skill-compliant Matplotlib figures."""
 
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ def printed_page_fraction(fig: plt.Figure, text_width: float = 6.5, text_height:
 
 
 def apply_paper_style(font_size: float = 16) -> list[tuple[float, float, float]]:
-    """Apply the default paperPlot style and return the seaborn deep palette."""
+    """Apply the default paper-plot-skill style and return the seaborn deep palette."""
     sns.set_theme(style="ticks", palette="deep")
     plt.rcParams.update(
         {

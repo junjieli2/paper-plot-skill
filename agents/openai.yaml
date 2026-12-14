@@ -1,4 +1,4 @@
 interface:
-  display_name: "paperPlot"
+  display_name: "paper-plot-skill"
   short_description: "Publication-quality Python scientific plotting"
-  default_prompt: "Use $paperplot to create a publication-quality scientific figure from my data."
+  default_prompt: "Use $paper-plot-skill to create a publication-quality scientific figure from my data."

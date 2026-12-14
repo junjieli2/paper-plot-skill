@@ -1,9 +1,9 @@
 ---
-name: paperplot
+name: paper-plot-skill
 description: Create or revise publication-quality scientific plots with Python. Use whenever a request involves Python plotting, figure generation, data visualization, subplot styling, or preparing figures for a paper; do not use for non-Python graphics unless the user asks to reproduce them in Python.
 ---
 
-# paperPlot
+# paper-plot-skill
 
 Create scientifically accurate, visually restrained figures that are ready for manuscript use.
 
@@ -40,7 +40,7 @@ The skill supports durable user-specific plotting rules.
 - Treat ordinary one-off figure instructions as local to that request; do not persist them merely because they differ from a default.
 - Deduplicate or update an existing rule instead of adding near-duplicates. If a new durable rule conflicts with an older one, keep the newest explicit preference and remove or revise the obsolete rule.
 - Briefly tell the user which durable rule was added or changed.
-- Writable copies of this skill normally exist at `~/.codex/skills/paperplot`, `~/.claude/skills/paperplot`, and `/home/kemove/WorkpaceP2/junjie/paper/skills/paperplot`. Keep their `references/user-rules.md` files synchronized. If one copy cannot be updated, continue the plotting task and report the unsynchronized location.
+- Writable copies of this skill normally exist at `~/.codex/skills/paper-plot-skill`, `~/.claude/skills/paper-plot-skill`, and `/home/kemove/WorkpaceP2/junjie/paper/skills/paper-plot-skill`. Keep their `references/user-rules.md` files synchronized. If one copy cannot be updated, continue the plotting task and report the unsynchronized location.
 
 ## Handoff
 
